@@ -1,0 +1,4 @@
+node_modules
+.env
+voice_state.json
+*.log
